@@ -1,0 +1,7 @@
+{
+  "name": "Breaktime",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
