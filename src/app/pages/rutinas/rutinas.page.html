@@ -1,0 +1,68 @@
+<ion-header>
+
+  <ion-toolbar>
+
+    <ion-buttons slot="start">
+
+      <ion-button (click)="volverHome()">
+
+        ← Inicio
+
+      </ion-button>
+
+    </ion-buttons>
+
+    <ion-title>
+
+      Biblioteca de Rutinas
+
+    </ion-title>
+
+  </ion-toolbar>
+
+</ion-header>
+
+<ion-content>
+
+  <div class="contenedor-rutinas">
+
+    <ion-card
+      class="rutina-card"
+      *ngFor="let rutina of rutinas"
+      (click)="abrirRutina(rutina.id)">
+
+      <ion-card-header>
+
+        <ion-card-title>
+
+          {{ rutina.categoria }}
+
+        </ion-card-title>
+
+      </ion-card-header>
+
+      <ion-card-content>
+
+        {{ rutina.nombre }}
+
+      </ion-card-content>
+
+    </ion-card>
+
+  </div>
+<div class="bottom-nav">
+
+  <ion-button fill="clear" routerLink="/home">
+    🏠 Home
+  </ion-button>
+
+  <ion-button fill="clear" routerLink="/rutinas">
+    💪 Rutinas
+  </ion-button>
+
+  <ion-button fill="clear" routerLink="/configuracion">
+    ⚙️ Ajustes
+  </ion-button>
+
+</div>
+</ion-content>

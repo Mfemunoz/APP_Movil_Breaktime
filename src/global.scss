@@ -35,3 +35,35 @@
 /* @import "@ionic/angular/css/palettes/dark.always.css"; */
 /* @import "@ionic/angular/css/palettes/dark.class.css"; */
 @import '@ionic/angular/css/palettes/dark.system.css';
+
+.bottom-nav {
+
+  position: fixed;
+
+  bottom: 0;
+
+  left: 0;
+
+  width: 100%;
+
+  background: white;
+
+  border-top: 1px solid #ddd;
+
+  display: flex;
+
+  justify-content: space-around;
+
+  align-items: center;
+
+  padding: 10px 0;
+
+  z-index: 999;
+
+  box-shadow: 0 -2px 10px rgba(0,0,0,.1);
+}
+
+.bottom-nav ion-button {
+
+  margin: 0;
+}

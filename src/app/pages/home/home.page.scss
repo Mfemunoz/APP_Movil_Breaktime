@@ -1,0 +1,39 @@
+.logo-container {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.app-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.timer-box {
+  background: #f4f5f8;
+  border-radius: 20px;
+  padding: 30px;
+  margin: 20px auto;
+  max-width: 500px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.timer {
+  font-size: 4rem;
+  font-weight: bold;
+  margin: 0;
+  text-align: center;
+}
+
+.menu-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}

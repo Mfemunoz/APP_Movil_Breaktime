@@ -1,0 +1,86 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>
+      Configuración
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+
+  <ion-item>
+    <ion-label>Intervalo</ion-label>
+
+    <ion-select [(ngModel)]="intervalo">
+
+      <ion-select-option value="30">
+        30 min
+      </ion-select-option>
+
+      <ion-select-option value="45">
+        45 min
+      </ion-select-option>
+
+      <ion-select-option value="60">
+        60 min
+      </ion-select-option>
+
+    </ion-select>
+
+  </ion-item>
+
+  <ion-item>
+    <ion-label>Vibración</ion-label>
+
+    <ion-toggle
+      [(ngModel)]="vibracion">
+    </ion-toggle>
+  </ion-item>
+
+  <ion-item>
+    <ion-label>Sonido</ion-label>
+
+    <ion-toggle
+      [(ngModel)]="sonido">
+    </ion-toggle>
+  </ion-item>
+
+  <ion-item>
+    <ion-label>Modo Oscuro</ion-label>
+
+    <ion-toggle
+      [(ngModel)]="modoOscuro"
+      (ionChange)="cambiarTema()">
+    </ion-toggle>
+
+  </ion-item>
+
+</ion-content>
+
+<div class="bottom-nav">
+
+  <ion-button
+    fill="clear"
+    routerLink="/home">
+
+    🏠 Home
+
+  </ion-button>
+
+  <ion-button
+    fill="clear"
+    routerLink="/rutinas">
+
+    💪 Rutinas
+
+  </ion-button>
+
+  <ion-button
+    fill="clear"
+    routerLink="/configuracion">
+
+    ⚙️ Ajustes
+
+  </ion-button>
+
+</div>

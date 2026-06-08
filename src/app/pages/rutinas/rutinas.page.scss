@@ -1,0 +1,68 @@
+.contenedor-rutinas {
+
+  display: grid;
+
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(160px, 1fr)
+  );
+
+  gap: 15px;
+
+  padding: 15px;
+}
+
+.rutina-card {
+
+  cursor: pointer;
+
+  min-height: 140px;
+
+  border-radius: 20px;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  text-align: center;
+
+  transition: .2s ease;
+}
+
+.rutina-card:hover {
+
+  transform: translateY(-3px);
+
+}
+
+ion-card-title {
+
+  font-size: 1.1rem;
+
+  font-weight: bold;
+
+  word-break: break-word;
+
+}
+
+ion-card-content {
+
+  font-size: 0.85rem;
+
+  color: gray;
+
+  word-break: break-word;
+
+}
+
+@media (max-width: 480px) {
+
+  .contenedor-rutinas {
+
+    grid-template-columns: 1fr;
+
+  }
+
+}
